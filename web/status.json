@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-09T01:58:58.391427+00:00",
+  "generated_at": "2026-12-10T06:21:04.522117+00:00",
   "total": 38,
-  "success": 12,
-  "already": 26,
+  "success": 0,
+  "already": 38,
   "failed": 0,
   "growth_status": "success",
   "forums": [
     {
       "forum": "上海城建职业学院",
       "level": 14,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "空间留言",
       "level": 13,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "空间访客",
@@ -44,7 +44,7 @@
     {
       "forum": "炫舞三生三世",
       "level": 13,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "新浪围脖",
@@ -82,14 +82,19 @@
       "status": "already"
     },
     {
+      "forum": "灵异",
+      "level": 13,
+      "status": "already"
+    },
+    {
       "forum": "爱你纵使繁华一场",
       "level": 13,
       "status": "already"
     },
     {
-      "forum": "灵异",
+      "forum": "picsart",
       "level": 13,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "葫芦侠三楼",
@@ -97,14 +102,9 @@
       "status": "already"
     },
     {
-      "forum": "picsart",
-      "level": 13,
-      "status": "success"
-    },
-    {
       "forum": "情侣",
       "level": 13,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "上海工会管理职业学院",
@@ -119,7 +119,7 @@
     {
       "forum": "江疏影",
       "level": 13,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "新媒体运营",
@@ -129,7 +129,7 @@
     {
       "forum": "天籁",
       "level": 12,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "义乌快递",
@@ -149,17 +149,17 @@
     {
       "forum": "养鱼",
       "level": 12,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "淘宝网",
       "level": 12,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "憨批",
       "level": 12,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "孙笑川",
@@ -179,7 +179,7 @@
     {
       "forum": "溪流缸",
       "level": 12,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "吴兴",
