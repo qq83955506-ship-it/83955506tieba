@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T08:19:22.932571+00:00",
+  "generated_at": "2026-12-13T06:32:18.219965+00:00",
   "total": 38,
-  "success": 0,
-  "already": 38,
+  "success": 4,
+  "already": 34,
   "failed": 0,
   "growth_status": "success",
   "forums": [
@@ -159,17 +159,17 @@
     {
       "forum": "憨批",
       "level": 12,
-      "status": "already"
+      "status": "success"
     },
     {
       "forum": "孙笑川",
       "level": 12,
-      "status": "already"
+      "status": "success"
     },
     {
       "forum": "相亲",
       "level": 12,
-      "status": "already"
+      "status": "success"
     },
     {
       "forum": "新孙笑川",
@@ -194,7 +194,7 @@
     {
       "forum": "周也",
       "level": 12,
-      "status": "already"
+      "status": "success"
     }
   ]
 }
