@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T07:44:38.867638+00:00",
+  "generated_at": "2026-12-16T23:09:29.593762+00:00",
   "total": 38,
-  "success": 0,
-  "already": 38,
+  "success": 5,
+  "already": 33,
   "failed": 0,
   "growth_status": "success",
   "forums": [
@@ -164,17 +164,17 @@
     {
       "forum": "孙笑川",
       "level": 12,
-      "status": "already"
+      "status": "success"
     },
     {
       "forum": "相亲",
       "level": 12,
-      "status": "already"
+      "status": "success"
     },
     {
       "forum": "新孙笑川",
       "level": 12,
-      "status": "already"
+      "status": "success"
     },
     {
       "forum": "溪流缸",
@@ -184,12 +184,12 @@
     {
       "forum": "吴兴",
       "level": 12,
-      "status": "already"
+      "status": "success"
     },
     {
       "forum": "湖州",
       "level": 12,
-      "status": "already"
+      "status": "success"
     },
     {
       "forum": "周也",
