@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T23:10:07.498250+00:00",
+  "generated_at": "2026-12-22T21:36:56.370715+00:00",
   "total": 38,
-  "success": 6,
-  "already": 32,
+  "success": 5,
+  "already": 33,
   "failed": 0,
   "growth_status": "success",
   "forums": [
@@ -154,7 +154,7 @@
     {
       "forum": "淘宝网",
       "level": 12,
-      "status": "already"
+      "status": "success"
     },
     {
       "forum": "憨批",
@@ -174,7 +174,7 @@
     {
       "forum": "新孙笑川",
       "level": 12,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "溪流缸",
@@ -184,17 +184,17 @@
     {
       "forum": "吴兴",
       "level": 12,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "湖州",
       "level": 12,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "周也",
       "level": 12,
-      "status": "already"
+      "status": "success"
     }
   ]
 }
