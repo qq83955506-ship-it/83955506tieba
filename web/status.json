@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T21:23:15.192336+00:00",
+  "generated_at": "2026-12-25T21:25:57.022591+00:00",
   "total": 38,
-  "success": 35,
-  "already": 3,
+  "success": 37,
+  "already": 1,
   "failed": 0,
   "growth_status": "success",
   "forums": [
@@ -174,12 +174,12 @@
     {
       "forum": "新孙笑川",
       "level": 12,
-      "status": "already"
+      "status": "success"
     },
     {
       "forum": "溪流缸",
       "level": 12,
-      "status": "already"
+      "status": "success"
     },
     {
       "forum": "吴兴",
