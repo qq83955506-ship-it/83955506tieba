@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T22:18:21.883383+00:00",
+  "generated_at": "2026-12-30T22:15:58.334792+00:00",
   "total": 38,
-  "success": 22,
-  "already": 16,
+  "success": 4,
+  "already": 34,
   "failed": 0,
   "growth_status": "success",
   "forums": [
@@ -54,12 +54,27 @@
     {
       "forum": "王者荣耀",
       "level": 13,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "男生头像",
       "level": 13,
-      "status": "success"
+      "status": "already"
+    },
+    {
+      "forum": "小说",
+      "level": 13,
+      "status": "already"
+    },
+    {
+      "forum": "yy",
+      "level": 13,
+      "status": "already"
+    },
+    {
+      "forum": "情侣头像",
+      "level": 13,
+      "status": "already"
     },
     {
       "forum": "快手",
@@ -67,84 +82,69 @@
       "status": "already"
     },
     {
-      "forum": "小说",
-      "level": 13,
-      "status": "success"
-    },
-    {
-      "forum": "yy",
-      "level": 13,
-      "status": "success"
-    },
-    {
-      "forum": "情侣头像",
-      "level": 13,
-      "status": "success"
-    },
-    {
       "forum": "灵异",
       "level": 13,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "爱你纵使繁华一场",
       "level": 13,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "picsart",
       "level": 13,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "葫芦侠三楼",
       "level": 13,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "情侣",
       "level": 13,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "上海工会管理职业学院",
       "level": 13,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "discuz",
       "level": 13,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "江疏影",
       "level": 13,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "新媒体运营",
       "level": 13,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "天籁",
       "level": 12,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "义乌快递",
       "level": 12,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "腾讯qq号",
       "level": 12,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "图",
       "level": 12,
-      "status": "success"
+      "status": "already"
     },
     {
       "forum": "养鱼",
